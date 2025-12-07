@@ -38,4 +38,4 @@ Output:The script produces a CSV log of emotion statistics:Code snippetTimestamp
   year={2024},
   organization={National University of Sciences and Technology (NUST)}
 }
-👥 AuthorsMohammad Hasnain - mhasnain.bsds23seecs@seecs.edu.pkMohid Arshad - marshad.bsds23seecs@seecs.edu.pkSchool of Electrical Engineering and Computer Sciences (SEECS) National University of Sciences and Technology (NUST), Islamabad, Pakistan.📄 LicenseThis project is licensed under the MIT License - see the LICENSE file for details.
+👥 AuthorsMohammad Hasnain - mhasnain.bsds23seecs@seecs.edu.pk Mohid Arshad - marshad.bsds23seecs@seecs.edu.pkSchool of Electrical Engineering and Computer Sciences (SEECS) National University of Sciences and Technology (NUST), Islamabad, Pakistan.📄 LicenseThis project is licensed under the MIT License - see the LICENSE file for details.
